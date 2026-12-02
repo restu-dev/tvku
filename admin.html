@@ -8,6 +8,7 @@ section{background:#fff;border-radius:14px;padding:14px;margin:0 0 14px;box-shad
 input,select{font:inherit;font-size:16px;padding:9px 10px;border:1px solid #b9b3d6;border-radius:8px;max-width:100%;min-height:42px}
 textarea{font:inherit;font-size:16px;padding:9px 10px;border:1px solid #b9b3d6;border-radius:8px;width:100%}
 .lkb{width:100%;padding:16px;font-size:18px;font-weight:700}.lkb.on{background:#b3261e}.lkb.off{background:#0b6e4f}.chip{background:#e3dffa;color:#1b1740;padding:6px 10px;min-height:36px;font-size:14px}
+button.sb2{background:#e0f2fe;color:#0c4a6e;font-weight:700;min-height:46px;padding:8px 16px}
 button:disabled{opacity:.4;cursor:default}
 button{font:inherit;padding:9px 14px;min-height:42px;border:0;border-radius:8px;background:#3a3290;color:#fff;cursor:pointer}
 button.x{background:#b3261e;padding:6px 10px;min-height:38px}button.s{background:#e3dffa;color:#1b1740}button.m{background:#e3dffa;color:#1b1740;padding:6px 10px;min-height:38px}
@@ -59,8 +60,8 @@ button.x{background:#b3261e;padding:6px 10px;min-height:38px}button.s{background
 <div id="fbno" hidden><section><h2>Firebase belum diatur</h2><p>Isi file <b>firebase-config.js</b> dengan konfigurasi proyek Firebase Anda, lalu muat ulang halaman ini. Langkahnya ada di <b>PANDUAN-FIREBASE.md</b>.</p></section></div>
 <div id="fbin" hidden><section><h2>Masuk ke Firebase</h2><div class="r"><input class="w" id="fe" type="email" placeholder="Email admin"><input class="w" id="fp" type="password" placeholder="Password"><button id="fgo">Masuk</button></div><small id="fer"></small></section></div>
 <div id="fbon" hidden>
-<div class="tabs"><button class="tb on" data-s="td">Hari ini</button><button class="tb" data-s="tk">Anak</button><button class="tb" data-s="ta">Kegiatan</button><button class="tb" data-s="tr">Hadiah</button><button class="tb" data-s="th">Riwayat</button><button class="tb" data-s="tg">Permainan</button><button class="tb" data-s="tq">Murotal</button><button class="tb" data-s="tl">Galeri</button><button class="tb" data-s="ts">Sholat</button><button class="s" id="fout">Keluar</button></div>
-<section id="td"></section><section id="tk" hidden></section><section id="ta" hidden></section><section id="tr" hidden></section><section id="th" hidden></section><section id="tg" hidden></section><section id="tq" hidden></section><section id="tl" hidden></section><section id="ts" hidden></section>
+<div class="tabs"><button class="tb on" data-s="td">Hari ini</button><button class="tb" data-s="tk">Anak</button><button class="tb" data-s="ta">Kegiatan</button><button class="tb" data-s="tr">Hadiah</button><button class="tb" data-s="th">Riwayat</button><button class="tb" data-s="tg">Permainan</button><button class="tb" data-s="tq">Murotal</button><button class="tb" data-s="tl">Galeri</button><button class="tb" data-s="ts">Sholat</button><button class="tb" data-s="tt">Tabungan</button><button class="s" id="fout">Keluar</button></div>
+<section id="td"></section><section id="tk" hidden></section><section id="ta" hidden></section><section id="tr" hidden></section><section id="th" hidden></section><section id="tg" hidden></section><section id="tq" hidden></section><section id="tl" hidden></section><section id="ts" hidden></section><section id="tt" hidden></section>
 </div></div></div></main>
 <div id="bar" hidden><span id="msg">Belum ada perubahan.</span><span><button class="s" id="cp">Salin JSON</button> <button id="sv">Simpan ke GitHub</button></span></div>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
@@ -189,7 +190,7 @@ function fbStart(){if(!FBOK){$('fbno').hidden=false;return}if(db)return;
 $('fgo').onclick=()=>auth.signInWithEmailAndPassword($('fe').value.trim(),$('fp').value).catch(e=>$('fer').textContent='Gagal masuk ('+e.code+'). Cek email dan password.');
 $('fp').onkeydown=e=>{if(e.key==='Enter')$('fgo').click()};
 
-function R(){if(!$('fbon').hidden)({td:rTd,tk:rTk,ta:rTa,tr:rTr,th:rTh,tg:rTg,tq:rTq,tl:rTl,ts:rTs})[stab]()}
+function R(){if(!$('fbon').hidden)({td:rTd,tk:rTk,ta:rTa,tr:rTr,th:rTh,tg:rTg,tq:rTq,tl:rTl,ts:rTs,tt:rTt})[stab]()}
 const none='<small>Belum ada data.</small>';
 
 function penBlock(k,d){const L=Object.entries(((A.penalties||{})[k.id]||{})[d]||{});
@@ -252,6 +253,23 @@ async function pTest(){const o=$('pres'),city=$('pc').value.trim(),ctry=$('pk').
   const T=j.data.timings,f=k=>{const v=String(T[k]).match(/(\d{1,2}):(\d{2})/);if(!v)return '?';const n=((+v[1]*60+ +v[2]+adj)%1440+1440)%1440;return pad(Math.floor(n/60))+':'+pad(n%60)};
   o.textContent='Berhasil'+(j.data.meta&&j.data.meta.timezone?' ('+j.data.meta.timezone+')':'')+': Subuh '+f('Fajr')+' · Terbit '+f('Sunrise')+' · Dzuhur '+f('Dhuhr')+' · Ashar '+f('Asr')+' · Maghrib '+f('Maghrib')+' · Isya '+f('Isha')}
  catch(e){o.textContent='Gagal terhubung ke layanan jadwal sholat.'}}
+const SAVI=['🐷','💰','🎁','🧸','🚲','🕋','📚','✈️','🏠','🎮','🍼','🎓','⚽','🎨'],NOM=[500,1000,2000,5000];
+let SV={},savColor=COLORS[0];
+const rpA=n=>'Rp '+(+n||0).toLocaleString('id-ID');
+const swatches=(cur,id)=>COLORS.map(c=>`<button class="sw${c===cur?' on':''}" style="background:${c}" data-act="scol" data-c="${c}"${id?` data-id="${id}"`:''} aria-label="Warna"></button>`).join('');
+function rTt(){const L=ls(A.savings);$('tt').innerHTML=`<h2>Tabungan</h2><small>Buat tabungan, lalu tambah atau kurangi saldonya dengan tombol nominal. Perubahan langsung tampil dan diucapkan di TV.</small>
+ <div class="fo"><div class="r"><input class="w" id="sn" placeholder="Nama tabungan, misalnya Tabungan Sepeda"><input id="st" type="number" min="0" placeholder="Target (opsional)" style="width:180px"></div>
+ <div class="r"><select id="si">${SAVI.map(x=>`<option>${x}</option>`).join('')}</select><input id="sie" placeholder="atau ketik emoji" style="width:130px">${swatches(savColor,'')}</div>
+ <div class="r"><button data-act="sadd">Tambah tabungan</button></div></div>`+
+ (L.map(s=>{const st=SV[s.id]||{mode:'add',amt:0},sub=st.mode==='sub',logs=Object.entries(((A.savlog||{})[s.id])||{}).sort((a,b)=>a[0]<b[0]?1:-1).slice(0,5);
+  return `<div class="fo" style="border-left:8px solid ${esc(s.color||COLORS[0])}"><div class="fh"><span style="font-size:30px">${esc(s.icon||'🐷')}</span><input class="w" data-sname="${s.id}" value="${esc(s.name)}"><button class="m" data-act="sup" data-id="${s.id}">▲</button><button class="m" data-act="sdn" data-id="${s.id}">▼</button><button class="x" data-act="sdel" data-id="${s.id}">Hapus</button></div>
+  <div class="r"><b style="font-size:24px">${rpA(s.balance)}</b><small>${s.target?'dari target '+rpA(s.target):'tanpa target'}</small></div>
+  <div class="r"><label>Target <input type="number" min="0" data-star="${s.id}" value="${s.target||''}" placeholder="kosong = tanpa target" style="width:170px"></label><select data-sico="${s.id}">${(SAVI.includes(s.icon)?SAVI:[s.icon||'🐷',...SAVI]).map(x=>`<option${x===s.icon?' selected':''}>${x}</option>`).join('')}</select><input data-sie="${s.id}" placeholder="emoji lain" style="width:90px"></div>
+  <div class="r">${swatches(s.color,s.id)}</div>
+  <div class="r"><button class="${sub?'s':''}" data-act="smode" data-id="${s.id}" data-m="add">➕ Tambah</button><button class="${sub?'':'s'}" data-act="smode" data-id="${s.id}" data-m="sub">➖ Kurangi</button></div>
+  <div class="r">${NOM.map(n=>`<button class="sb2" data-act="snom" data-id="${s.id}" data-n="${n}">${sub?'−':'+'}${n.toLocaleString('id-ID')}</button>`).join('')}<button class="m" data-act="sclr" data-id="${s.id}">Reset</button></div>
+  <div class="r"><b>${sub?'Dikurangi':'Ditambah'}: ${rpA(st.amt)}</b><button class="${sub?'x':''}" data-act="ssave" data-id="${s.id}">Simpan</button></div>
+  ${logs.map(([k,l])=>`<div class="v"><small>${l.n>0?'➕':'➖'} ${rpA(Math.abs(l.n))} · ${l.ts?new Date(l.ts).toLocaleString('id-ID',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):''}</small></div>`).join('')}</div>`}).join('')||'<small>Belum ada tabungan.</small>')}
 function rTq(){const its=ls(A.murotal),on=A.murotalOn!==false,src=A.murotalSource==='radio'?'radio':'yt';
  $('tq').innerHTML=`<h2>Murotal dan radio di Bintang Hebat</h2>
  <button class="tgb ${on?'on':'off'}" data-act="qtog">${on?'✅ AKTIF. Diputar di layar Bintang Hebat. Tekan untuk menonaktifkan':'⏸ NONAKTIF. Tekan untuk mengaktifkan'}</button>
@@ -281,7 +299,7 @@ function fmv(path,list,id,dir){const i=list.findIndex(x=>x.id===id),j=i+dir;if(j
 function pic(file,cb){const im=new Image(),u=URL.createObjectURL(file);im.onload=()=>{const s=Math.min(im.width,im.height),c=document.createElement('canvas');c.width=c.height=256;c.getContext('2d').drawImage(im,(im.width-s)/2,(im.height-s)/2,s,s,0,0,256,256);URL.revokeObjectURL(u);cb(c.toDataURL('image/jpeg',.75))};im.src=u}
 
 $('fbon').onclick=async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
- if(d.s){stab=d.s;document.querySelectorAll('#fbon .tabs .tb').forEach(x=>x.className='tb'+(x.dataset.s===stab?' on':''));['td','tk','ta','tr','th','tg','tq','tl','ts'].forEach(i=>$(i).hidden=i!==stab);return R()}
+ if(d.s){stab=d.s;document.querySelectorAll('#fbon .tabs .tb').forEach(x=>x.className='tb'+(x.dataset.s===stab?' on':''));['td','tk','ta','tr','th','tg','tq','tl','ts','tt'].forEach(i=>$(i).hidden=i!==stab);return R()}
  if(b.id==='fout')return auth.signOut();
  const a=d.act;if(!a)return;const K=ls(A.kids),AC=ls(A.activities);
  if(a==='star'){const cur=+scOf(d.k,day0)[d.a]||0;setScore(d.k,d.a,day0,+d.n===cur?0:+d.n)}
@@ -309,6 +327,19 @@ $('fbon').onclick=async e=>{const b=e.target.closest('button');if(!b)return;cons
   if(!city&&!la)return alert('Isi nama kota atau koordinat.');
   ref('prayer').set({on:!(A.prayer&&A.prayer.on===false),city:city||'Semarang',country:ctry||'Indonesia',method:+$('pm').value,adj:+$('pa').value||0,warn:$('pwn').checked,badge:$('pbd').checked,lat:la||null,lon:lo||null})}
  else if(a==='ptest')pTest()
+ else if(a==='scol'){if(d.id)ref('savings/'+d.id+'/color').set(d.c);else{savColor=d.c;R()}}
+ else if(a==='sadd'){const nm=$('sn').value.trim(),tg=+$('st').value||0;if(!nm)return alert('Isi nama tabungan.');const ic=Array.from($('sie').value.trim()).slice(0,6).join('')||$('si').value;ref('savings/'+ref('savings').push().key).set({name:nm,target:tg>0?tg:null,icon:ic,color:savColor,balance:0,order:Date.now()})}
+ else if(a==='smode'){SV[d.id]={mode:d.m,amt:0};R()}
+ else if(a==='snom'){const st=SV[d.id]||(SV[d.id]={mode:'add',amt:0});st.amt+=+d.n;R()}
+ else if(a==='sclr'){SV[d.id]={mode:(SV[d.id]||{}).mode||'add',amt:0};R()}
+ else if(a==='sup'||a==='sdn')fmv('savings',ls(A.savings),d.id,a==='sup'?-1:1)
+ else if(a==='sdel'){if(confirm('Hapus tabungan ini beserta riwayatnya?')){ref('savings/'+d.id).remove();ref('savlog/'+d.id).remove();delete SV[d.id]}}
+ else if(a==='ssave'){const st=SV[d.id]||{mode:'add',amt:0};if(!st.amt)return alert('Pilih nominal dulu.');const dl=(st.mode==='sub'?-1:1)*st.amt;
+  const r=await ref('savings/'+d.id+'/balance').transaction(c=>{const v=+c||0;return v+dl<0?undefined:v+dl});
+  if(!r.committed)return alert('Saldo tidak cukup untuk dikurangi '+rpA(st.amt)+'.');
+  SV[d.id]={mode:st.mode,amt:0};ref('savlog/'+d.id).push({n:dl,ts:TS()});
+  const ks=Object.keys((A.savlog||{})[d.id]||{}).sort();ks.slice(0,Math.max(0,ks.length+1-20)).forEach(k=>ref('savlog/'+d.id+'/'+k).remove());
+  ref('events/sav').set({sid:d.id,d:dl,bal:r.snapshot.val(),ts:TS()});R()}
  else if(a==='ltog'){db.ref('gal/cfg/on').set(!(GL.cfg&&GL.cfg.on))}
  else if(a==='lsave'){const key=$('dk').value.trim(),fid=dfId($('df').value.trim());if(!key||!fid)return alert('Isi kunci API dan link folder yang benar.');db.ref('gal/cfg').set({key,folder:fid,on:!GL.cfg||GL.cfg.on!==false})}
  else if(a==='ltest')lTest();
@@ -331,6 +362,10 @@ $('fbon').onchange=e=>{const t=e.target,d=t.dataset,td=ds(new Date());
  else if(d.an)ref('activities/'+d.an+'/name').set(t.value.trim()||'Kegiatan');
  else if(d.am)ref('activities/'+d.am+'/max').set(+t.value);
  else if(d.ak){const a=A.activities[d.a];let cur=a.kids==='all'?Object.fromEntries(ls(A.kids).map(k=>[k.id,true])):{...(a.kids||{})};t.checked?cur[d.ak]=true:delete cur[d.ak];const all=ls(A.kids).every(k=>cur[k.id]);ref('activities/'+d.a+'/kids').set(all?'all':(Object.keys(cur).length?cur:null))}
+ else if(d.sname)ref('savings/'+d.sname+'/name').set(t.value.trim()||'Tabungan')
+ else if(d.star)ref('savings/'+d.star+'/target').set(+t.value>0?+t.value:null)
+ else if(d.sico)ref('savings/'+d.sico+'/icon').set(t.value)
+ else if(d.sie){const v=Array.from(t.value.trim()).slice(0,6).join('');if(v)ref('savings/'+d.sie+'/icon').set(v)}
  else if(d.gen!==undefined)ref('game/enabled/'+d.gen).set(t.checked)
  else if(t.name==='qs')ref('murotalSource').set(t.value)
  else if(t.id==='gdef')ref('game/useDefault').set(t.checked)

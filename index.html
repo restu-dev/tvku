@@ -115,6 +115,12 @@ body.lite .st{display:none}body.lite *{animation:none!important;transition:none!
 .pcard.cur{background:#0b6e4f}.pcard.nx{border-color:#ffd23f;animation:hp .9s infinite alternate}
 #pw{position:fixed;top:2vh;left:50%;transform:translateX(-50%);z-index:12;display:none;background:#0f766e;color:#fff;padding:1.4vh 3vw;border-radius:3vh;font-size:3.6vh;font-weight:700;box-shadow:0 1vh 0 #0005;white-space:nowrap}
 #tm{white-space:nowrap}#tm .tp{margin-left:1.4vw;padding-left:1.4vw;border-left:.3vh solid #fff7}#tm span:first-child{margin:0;padding:0;border:0}
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(38vh,1fr));gap:2.5vw}
+.scard{background:linear-gradient(160deg,var(--sc),#1b1740 95%);border-radius:3vh;padding:3vh 2vw;text-align:center;box-shadow:0 1vh 0 #0005}
+.scard .si{font-size:12vh;line-height:1}.scard .sn{font-size:3.6vh;font-weight:700;margin:1vh 0}
+.scard .sb{font-size:7vh;font-weight:700;background:#fff;color:#1b1740;border-radius:3vh;padding:.6vh 1.6vw;display:inline-block}
+.sbar{height:3vh;background:#0006;border-radius:2vh;margin:2.4vh 1vw 1vh;overflow:hidden}.sbar i{display:block;height:100%;background:linear-gradient(90deg,#ffd23f,#ff9f1c);transition:width 1.2s}
+.stt2{font-size:2.6vh}.scard.pop{animation:pp .9s cubic-bezier(.2,1.6,.4,1)}
 </style></head><body>
 <div id="app"></div>
 <div id="pl"><div id="player"></div><div id="sh"></div></div>
@@ -123,7 +129,7 @@ body.lite .st{display:none}body.lite *{animation:none!important;transition:none!
 <script src="firebase-config.js"></script>
 <script>
 const WARN=[10,5,1];
-let D={folders:[],settings:{mode:'off'},child:{},lock:{}},lastTxt='',lkT=null,lkKey='',view='welcome',fi=0,Q=[],qi=0,P=null,locked=false,tu=false,mur=false,hadGames=true,alO=[],vPrev=true,paused=false,fired={},actx=null;
+let D={folders:[],settings:{mode:'off'},child:{},lock:{}},lastTxt='',lkT=null,lkKey='',view='welcome',fi=0,Q=[],qi=0,P=null,locked=false,tu=false,mur=false,hadGames=true,hadSav='',alO=[],vPrev=true,paused=false,fired={},actx=null;
 const $=s=>document.querySelector(s),day=()=>new Date().toDateString();
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const J=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
@@ -186,12 +192,12 @@ setInterval(()=>{if(view==='prayer')prUpdate();if(view==='play'&&!paused&&D.sett
  if(showW)WARN.forEach(m=>{if(vs.left>m*60)fired[m]=0;else if(!fired[m]){fired[m]=1;if(vs.left>m*60-20&&view==='play')warn(m)}})},1000);
 let ldK=0;setInterval(()=>{if(ldK++%(FB_ON?3:1)===0)load()},20000);
 
-function draw(){const a=$('#app');if(view!=='stars')mwOff();if(view==='stars'){drawStars();return}if(view==='games'){drawGames();return}if(view==='game'){drawGame();return}if(view==='gal'){drawGal();return}if(view==='galv'){drawGv();return}if(view==='prayer'){drawPrayer();return}
+function draw(){const a=$('#app');if(view!=='stars')mwOff();if(view==='stars'){drawStars();return}if(view==='games'){drawGames();return}if(view==='game'){drawGame();return}if(view==='gal'){drawGal();return}if(view==='galv'){drawGv();return}if(view==='prayer'){drawPrayer();return}if(view==='sav'){drawSav();return}
  if(view==='welcome'){const c=D.child||{};if(!c.name&&!c.photo){view='folders';return draw()}
   a.innerHTML=`<div class="wl">${c.photo?`<img class="ph" src="${c.photo}" alt="">`:''}<h1>Halo${c.name?', '+esc(c.name):''}!</h1><button class="c b" data-go>▶ Mulai</button></div>`}
  else if(view==='folders'){const L=J('last',null);let rs='';
   if(L&&D.folders[L.f]){const v=D.folders[L.f].videos.findIndex(x=>x.id===L.id);if(v>=0)rs=`<button class="c f rs" data-r="${L.f}.${v}">▶ Lanjutkan: ${esc(D.folders[L.f].videos[v].title)}</button>`}
-  a.innerHTML='<h1>Pilih folder</h1><div class="g">'+rs+starCard()+gameCard()+galCard()+prayerCard()+(D.folders.length?D.folders.map((f,i)=>`<button class="c f" style="--bg:${esc(f.color||'#2a2466')}" data-f="${i}"><i>${esc(f.icon||'📁')}</i>${esc(f.name)}<small>${f.videos.length} video</small></button>`).join(''):'<p>Belum ada folder. Tambahkan lewat halaman Admin.</p>')+'</div>'}
+  a.innerHTML='<h1>Pilih folder</h1><div class="g">'+rs+starCard()+gameCard()+galCard()+prayerCard()+savCard()+(D.folders.length?D.folders.map((f,i)=>`<button class="c f" style="--bg:${esc(f.color||'#2a2466')}" data-f="${i}"><i>${esc(f.icon||'📁')}</i>${esc(f.name)}<small>${f.videos.length} video</small></button>`).join(''):'<p>Belum ada folder. Tambahkan lewat halaman Admin.</p>')+'</div>'}
  else{const f=D.folders[fi];a.innerHTML=`<button class="c b" data-back>‹ Kembali</button><h1>${esc(f.icon||'')} ${esc(f.name)}</h1>${vb()}<div class="g">`+f.videos.map((v,i)=>`<button class="c v${v.bad?' bad':''}" data-v="${i}"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt=""><span>${esc(v.title)}</span>${isBad(v)?'<em>⚠ Tidak bisa diputar</em>':''}</button>`).join('')+'</div>'}
  const first=a.querySelector('.c:not([disabled])');if(first)first.focus()}
 
@@ -202,6 +208,7 @@ $('#app').onclick=e=>{const b=e.target.closest('.c');if(!b)return;audio();const 
  else if(d.pg!==undefined){view='games';draw()}
  else if(d.gal!==undefined||d.gchk!==undefined)galOpen()
  else if(d.pry!==undefined)prayerOpen()
+ else if(d.sav!==undefined){view='sav';draw()}
  else if(d.gi!==undefined)galView(+d.gi)
  else if(d.gprev!==undefined)galStep(-1)
  else if(d.gnext!==undefined)galStep(1)
@@ -230,7 +237,7 @@ function pcTimer(){clearTimeout(hT);hT=setTimeout(pcHide,7000)}
 function pcShow(){const p=$('#pc'),b=p.querySelector('.pp');p.style.display='flex';b.textContent=paused?'▶ Lanjut':'⏸ Jeda';b.focus();pcTimer()}
 function hint(){pcShow()}
 function stop(){sv();galStop();if(P&&P.stopVideo)P.stopVideo();show('#pl',0);mwOff();pcHide()}
-function back(){if(locked)return;if(tu){dismissTU();return}if(view==='play'){stop();view=mur?'murotal':'videos';mur=false}else if(view==='murotal')view='stars';else if(view==='videos')view='folders';else if(view==='stars')view='folders';else if(view==='game'){exitGame();view='games'}else if(view==='prayer')view='folders';else if(view==='galv'){galStop();view='gal'}else if(view==='gal'){galLeave();view='folders'}else if(view==='games')view='folders';else return;draw()}
+function back(){if(locked)return;if(tu){dismissTU();return}if(view==='play'){stop();view=mur?'murotal':'videos';mur=false}else if(view==='murotal')view='stars';else if(view==='videos')view='folders';else if(view==='stars')view='folders';else if(view==='game'){exitGame();view='games'}else if(view==='prayer')view='folders';else if(view==='sav')view='folders';else if(view==='galv'){galStop();view='gal'}else if(view==='gal'){galLeave();view='folders'}else if(view==='games')view='folders';else return;draw()}
 
 const isBackKey=e=>{const k=e.key;return k==='Escape'||k==='Backspace'||k==='BrowserBack'||k==='GoBack'||e.keyCode===4||e.keyCode===27};
 document.addEventListener('keydown',e=>{const k=e.key;audio();if(isBackKey(e)){e.preventDefault();return}
@@ -252,7 +259,7 @@ $('#sh').onclick=()=>{paused=!paused;paused?P.pauseVideo():P.playVideo()};
 
 /* BH-START: Bintang Hebat (Firebase Realtime Database) */
 const DB=((window.FBC&&FBC.databaseURL)||'').replace(/\/$/,''),FB_ON=!!DB&&!/ISI/.test(DB);
-let A=J('kb',{}),PH=J('kp',{}),lastA='',sseT=0,PS={},seenTs=null,pT=null,hadKids=false;
+let A=J('kb',{}),PH=J('kp',{}),lastA='',sseT=0,PS={},seenTs=null,seenSav=null,pT=null,hadKids=false;
 const pad=n=>String(n).padStart(2,'0'),ds=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
 const monday=d=>{const x=new Date(d.getFullYear(),d.getMonth(),d.getDate());x.setDate(x.getDate()-(x.getDay()+6)%7);return x};
 const ls=o=>Object.entries(o||{}).map(([id,v])=>({id,...v})).sort((a,b)=>(a.order||0)-(b.order||0));
@@ -272,11 +279,13 @@ async function pull(){if(!FB_ON)return;try{const r=await fetch(DB+'/app.json?_='
  if(ch)onData()}catch(e){}}
 function conn(){if(!FB_ON||!window.EventSource)return;try{const es=new EventSource(DB+'/app.json'),tk=()=>{sseT=Date.now()},h=()=>{tk();clearTimeout(pT);pT=setTimeout(pull,300)};es.onopen=tk;es.addEventListener('keep-alive',tk);es.addEventListener('put',h);es.addEventListener('patch',h)}catch(e){}}
 function onData(){document.body.classList.toggle('lite',!!A.lite);const e=A.events&&A.events.last;if(e&&e.ts){if(seenTs===null)seenTs=e.ts;else if(e.ts!==seenTs){seenTs=e.ts;cele(e)}}
+ const sv2=A.events&&A.events.sav;if(sv2&&sv2.ts){if(seenSav===null)seenSav=sv2.ts;else if(sv2.ts!==seenSav){seenSav=sv2.ts;savCele(sv2)}}
  const hk=kidsOn().length>0;if(view==='game'&&G&&!gOn(G.id)){exitGame();view='games';drawGames();return}
  if(view==='stars')drawStars();
  else if(view==='games')drawGames();
+ else if(view==='sav')drawSav();
  else if(view==='prayer'&&PRC&&PRC.k!==prKey())prayerOpen();
- else if(view==='folders'){const ga=Object.keys(GAMES).some(gOn);if(hk!==hadKids||ga!==hadGames){hadKids=hk;hadGames=ga;draw()}else{const el=document.querySelector('.sc');if(el)el.innerHTML=scTxt()}}}
+ else if(view==='folders'){const ga=Object.keys(GAMES).some(gOn);const sk=JSON.stringify(A.savings||{});if(hk!==hadKids||ga!==hadGames||sk!==hadSav){hadKids=hk;hadGames=ga;hadSav=sk;draw()}else{const el=document.querySelector('.sc');if(el)el.innerHTML=scTxt()}}}
 
 function scTxt(){const t=ds(new Date());return kidsOn().map(k=>esc(k.name)+' '+dayTot(k.id,t)+'⭐').join(' · ')}
 function starCard(){const ks=kidsOn();if(!FB_ON||!ks.length)return '';
@@ -493,6 +502,28 @@ function prWarn(n){if(!n||locked||(A.prayer||{}).warn===false||n.diff>10||n.diff
  if(view!=='play')say('Sebentar lagi masuk waktu '+prNm(n.nx)+'. '+m+' menit lagi.');
  setTimeout(()=>{el.style.display='none'},20000)}
 /* PRAY-END */
+
+/* SAV-START: Tabungan (data real-time dari admin, diumumkan dengan suara) */
+const rp=n=>'Rp '+(+n||0).toLocaleString('id-ID');
+function terbilang(n){n=Math.floor(Math.abs(+n||0));const s=['','satu','dua','tiga','empat','lima','enam','tujuh','delapan','sembilan','sepuluh','sebelas'];
+ const t=x=>{if(x<12)return s[x];if(x<20)return s[x-10]+' belas';if(x<100)return s[Math.floor(x/10)]+' puluh'+(x%10?' '+s[x%10]:'');if(x<200)return 'seratus'+(x-100?' '+t(x-100):'');if(x<1000)return s[Math.floor(x/100)]+' ratus'+(x%100?' '+t(x%100):'');if(x<2000)return 'seribu'+(x-1000?' '+t(x-1000):'');if(x<1e6)return t(Math.floor(x/1000))+' ribu'+(x%1000?' '+t(x%1000):'');if(x<1e9)return t(Math.floor(x/1e6))+' juta'+(x%1e6?' '+t(x%1e6):'');return t(Math.floor(x/1e9))+' miliar'+(x%1e9?' '+t(x%1e9):'')};
+ return n===0?'nol':t(n)}
+let SVP={};
+const savTotal=()=>ls(A.savings).reduce((n,s)=>n+(+s.balance||0),0);
+function savCard(){const L=ls(A.savings);if(!L.length)return '';return `<button class="c f" style="--bg:linear-gradient(135deg,#f59e0b,#d97706)" data-sav><i>🐷</i>Tabungan<small>${L.length} tabungan · ${rp(savTotal())}</small></button>`}
+function drawSav(){const a=$('#app'),L=ls(A.savings);
+ a.innerHTML='<button class="c b" data-back>‹ Kembali</button><h1>🐷 Tabungan</h1>'+(L.length?'<div class="sg">'+L.map(s=>{const b=+s.balance||0,tg=+s.target||0,pc=tg?Math.min(100,Math.round(b/tg*100)):0,pop=SVP[s.id]!=null&&SVP[s.id]!==b;SVP[s.id]=b;
+  return `<div class="scard${pop?' pop':''}" style="--sc:${esc(s.color||'#f59e0b')}"><div class="si">${esc(s.icon||'🐷')}</div><div class="sn">${esc(s.name)}</div><div class="sb">${rp(b)}</div>`+(tg?`<div class="sbar"><i style="width:${pc}%"></i></div><div class="stt2">${b>=tg?'🎉 Target tercapai! ':''}Target ${rp(tg)} · ${pc}%</div>`:'')+'</div>'}).join('')+'</div>':'<p style="font-size:3.4vh">Belum ada tabungan. Tambahkan lewat halaman Admin.</p>');
+ const f=a.querySelector('.c');if(f)f.focus()}
+function coin(){if(!actx)return;const t=actx.currentTime;[988,1319].forEach((f,i)=>{const o=actx.createOscillator(),g=actx.createGain(),s=t+i*.09;o.type='square';o.frequency.value=f;g.gain.setValueAtTime(.18,s);g.gain.exponentialRampToValueAtTime(.001,s+.35);o.connect(g);g.connect(actx.destination);o.start(s);o.stop(s+.4)})}
+function savCele(e){if(locked)return;const s=ls(A.savings).find(x=>x.id===e.sid);if(!s)return;const up=e.d>0,amt=Math.abs(e.d),prev=e.bal-e.d,hit=up&&+s.target>0&&e.bal>=+s.target&&prev<+s.target;
+ const txt='Tabungan '+s.name+(up?' bertambah ':' berkurang ')+terbilang(amt)+' rupiah. Saldo sekarang '+terbilang(e.bal)+' rupiah.'+(hit?' Selamat, target tabungan tercapai!':'');
+ if(view==='play'){const n=$('#note');n.textContent='🐷 '+(up?'+':'−')+rp(amt)+' · '+s.name;n.style.display='block';if(up)coin();else tone(2,330);setTimeout(()=>{n.style.display='none'},6000);return}
+ const o=$('#ce');celeN++;mwHold();
+ o.innerHTML=`<div class="cb"><div class="bigst" style="animation:none;font-size:14vh">${esc(s.icon||'🐷')}</div><div class="ct" style="color:${up?'#7CFC9A':'#ffb4a9'}">${up?'+':'−'}${rp(amt)}</div><div class="ct" style="font-size:4.4vh">${esc(s.name)} · Saldo ${rp(e.bal)}${hit?' 🎉':''}</div></div>`;
+ o.style.display='flex';if(up){coin();confetti(hit?60:25)}else tone(2,330);setTimeout(()=>say(txt),700);
+ setTimeout(()=>{o.style.display='none';$('#cf').innerHTML='';celeN=Math.max(0,celeN-1);if(!celeN)mwRes()},hit?8000:6000)}
+/* SAV-END */
 document.body.classList.toggle('lite',!!A.lite);hadKids=ls(A.kids).length>0;if(FB_ON){pull();conn();setInterval(()=>{if(Date.now()-sseT>90000)pull()},30000);setInterval(pull,600000);
  let geT='';setInterval(async()=>{if(view!=='games'&&view!=='game')return;try{const x=await (await fetch(DB+'/app/game/enabled.json?_='+Date.now(),{cache:'no-store'})).text();if(geT&&x!==geT)pull();geT=x}catch(e){}},5000)}
 addEventListener('pagehide',sv);
