@@ -8,6 +8,18 @@
  },
  "folders": [
   {
+   "name": "Belajar Bercerita",
+   "icon": "🌈",
+   "color": "#0b6e4f",
+   "videos": [
+    {
+     "id": "3aUQZgIgAl8",
+     "title": "Belajar Bercerita 1",
+     "bad": false
+    }
+   ]
+  },
+  {
    "name": "Sahl",
    "videos": [
     {
@@ -36,103 +48,128 @@
    "videos": [
     {
      "id": "ugx0Gbj2efY",
-     "title": "Jungle Book Shōnen Mowgli (Buku Hutan) 🐍 | 3D 4K | Kartun Anak Anak | Bahasa Indonesia Cerita Anak"
+     "title": "Jungle Book Shōnen Mowgli (Buku Hutan) 🐍 | 3D 4K | Kartun Anak Anak | Bahasa Indonesia Cerita Anak",
+     "bad": false
     },
     {
      "id": "tLZukY9CkbM",
-     "title": "Belajar Nama Kendaraan Berat dan Fungsinya untuk Anak | Alat Berat & Kendaraan Konstruksi"
+     "title": "Belajar Nama Kendaraan Berat dan Fungsinya untuk Anak | Alat Berat & Kendaraan Konstruksi",
+     "bad": false
     },
     {
      "id": "ABhimW68hHQ",
-     "title": "Belajar Tentang Konstruksi Bersama Wayne the Bulldozer & Jake the Skid Steer! | A DAY AT WORK"
+     "title": "Belajar Tentang Konstruksi Bersama Wayne the Bulldozer & Jake the Skid Steer! | A DAY AT WORK",
+     "bad": false
     },
     {
      "id": "w2MzmaJngw0",
-     "title": "Mengenal 50 Jenis Kereta Api dan Fungsinya | Belajar Kendaraan untuk Anak 🚂"
+     "title": "Mengenal 50 Jenis Kereta Api dan Fungsinya | Belajar Kendaraan untuk Anak 🚂",
+     "bad": false
     },
     {
      "id": "J6mTsiyp6Ko",
-     "title": "100 Hewan Mamalia | Kucing, Sapi, Harimau, Kapibara, Gorila"
+     "title": "100 Hewan Mamalia | Kucing, Sapi, Harimau, Kapibara, Gorila",
+     "bad": false
     },
     {
      "id": "KBW0kJyRxjE",
-     "title": "Mengenal Jenis Excavator dan Fungsinya untuk Anak | Ekskavator"
+     "title": "Mengenal Jenis Excavator dan Fungsinya untuk Anak | Ekskavator",
+     "bad": false
     },
     {
      "id": "w3SxvCCI7ME",
-     "title": "Mengenal Kendaraan Emergency dan Fungsinya 🚓🚑🚒 | Belajar Nama Kendaraan Darurat untuk Anak"
+     "title": "Mengenal Kendaraan Emergency dan Fungsinya 🚓🚑🚒 | Belajar Nama Kendaraan Darurat untuk Anak",
+     "bad": false
     },
     {
      "id": "lIAhDHHsUKs",
-     "title": "Mengenal 50 Jenis Kendaraan Aneh | Belajar Transportasi untuk Anak 🚌🚗"
+     "title": "Mengenal 50 Jenis Kendaraan Aneh | Belajar Transportasi untuk Anak 🚌🚗",
+     "bad": false
     },
     {
      "id": "jOgsWVElteM",
-     "title": "Belajar Mengenal Macam-macam Motor dan Fungsinya | Alat Transportasi Kendaraan untuk Anak 🏍️"
+     "title": "Belajar Mengenal Macam-macam Motor dan Fungsinya | Alat Transportasi Kendaraan untuk Anak 🏍️",
+     "bad": false
     },
     {
      "id": "m7DWOMEg7wk",
-     "title": "Mengenal 50 Macam Kendaraan Balap | Formula 1, Nascar, MotoGP, Balap Sepeda"
+     "title": "Mengenal 50 Macam Kendaraan Balap | Formula 1, Nascar, MotoGP, Balap Sepeda",
+     "bad": false
     },
     {
      "id": "aRooidxr-L0",
-     "title": "Mengenal Kereta Cepat dari Berbagai Negara di Dunia | Shinkansen, Whoosh 🚄"
+     "title": "Mengenal Kereta Cepat dari Berbagai Negara di Dunia | Shinkansen, Whoosh 🚄",
+     "bad": false
     },
     {
      "id": "3aHErrtnZrk",
-     "title": "Group 3/4 | Hotwheels Tournament S2"
+     "title": "Group 3/4 | Hotwheels Tournament S2",
+     "bad": false
     },
     {
      "id": "LwSrmRgwt28",
-     "title": "Group 1/2/3 Stage 2 | Hotwheels Tournament S2"
+     "title": "Group 1/2/3 Stage 2 | Hotwheels Tournament S2",
+     "bad": false
     },
     {
      "id": "cinlNEJMgMA",
-     "title": "Group 5/6 | Hotwheels Tournament S2"
+     "title": "Group 5/6 | Hotwheels Tournament S2",
+     "bad": false
     },
     {
      "id": "wrWkwsbk-HY",
-     "title": "10 Tank Berlapis Baja Tercanggih dan Termahal Di Dunia"
+     "title": "10 Tank Berlapis Baja Tercanggih dan Termahal Di Dunia",
+     "bad": false
     },
     {
      "id": "zuMyiaTBKWA",
-     "title": "Jenis-Jenis Tank Era Perang Kemerdekaan"
+     "title": "Jenis-Jenis Tank Era Perang Kemerdekaan",
+     "bad": false
     },
     {
      "id": "_MGH4xn3xlY",
-     "title": "10 Helicopter Tercanggih Dan Tercepat Di Dunia Saat Ini"
+     "title": "10 Helicopter Tercanggih Dan Tercepat Di Dunia Saat Ini",
+     "bad": false
     },
     {
      "id": "WGCwWKW6hrU",
-     "title": "HELICOPTER Vehicle - Types of Air Vehicles | Ambulance, Coastguard, Police, Military Helicopter"
+     "title": "HELICOPTER Vehicle - Types of Air Vehicles | Ambulance, Coastguard, Police, Military Helicopter",
+     "bad": false
     },
     {
      "id": "q-MN40k-Bf8",
-     "title": "10 HELI SERANG TERBAIK DIDUNIA"
+     "title": "10 HELI SERANG TERBAIK DIDUNIA",
+     "bad": false
     },
     {
      "id": "O4yBPRQGeC0",
-     "title": "Belajar alat transportasi laut | jenis-jenis kapal laut dan fungsinya"
+     "title": "Belajar alat transportasi laut | jenis-jenis kapal laut dan fungsinya",
+     "bad": false
     },
     {
      "id": "0sS2bKd2rtk",
-     "title": "Every Naval Warship Type Explained"
+     "title": "Every Naval Warship Type Explained",
+     "bad": false
     },
     {
      "id": "KtdCNB7ANtE",
-     "title": "10 KAPAL TEMPUR TERKUAT DI DUNIA SAMPAI SAAT INI"
+     "title": "10 KAPAL TEMPUR TERKUAT DI DUNIA SAMPAI SAAT INI",
+     "bad": false
     },
     {
      "id": "eHw52E1OZkI",
-     "title": "LARGEST AIRCRAFT in the world | Antonov, Airbus, Lockheed Martin, Boeing, Kawasaki - BIG Air Vehicle"
+     "title": "LARGEST AIRCRAFT in the world | Antonov, Airbus, Lockheed Martin, Boeing, Kawasaki - BIG Air Vehicle",
+     "bad": false
     },
     {
      "id": "pep0LEcDW_c",
-     "title": "Jenis Pesawat Dan Fungsi Pesawat || Pesawat Tempur, Cargo, Amfibi || Kind And Function Of Airplane"
+     "title": "Jenis Pesawat Dan Fungsi Pesawat || Pesawat Tempur, Cargo, Amfibi || Kind And Function Of Airplane",
+     "bad": false
     },
     {
      "id": "wG-aGA0fw1I",
-     "title": "10 Jet Tempur Tercanggih dan Termahal di Dunia"
+     "title": "10 Jet Tempur Tercanggih dan Termahal di Dunia",
+     "bad": false
     }
    ]
   },
@@ -250,11 +287,13 @@
     },
     {
      "id": "vBTmCSSNIxc",
-     "title": "SURAH AN-NAS sampai AL-QORI'AH METODE TILAWATI"
+     "title": "SURAH AN-NAS sampai AL-QORI'AH METODE TILAWATI",
+     "bad": false
     },
     {
      "id": "yaK3172oiiw",
-     "title": "Murottal Metode Ummi Surat Annas-AlQoriah full Arab Indonesia terjemah"
+     "title": "Murottal Metode Ummi Surat Annas-AlQoriah full Arab Indonesia terjemah",
+     "bad": false
     }
    ]
   },
@@ -265,191 +304,238 @@
    "videos": [
     {
      "id": "QlrqUeiLNIs",
-     "title": "Kenapa Harus Membuang Sampah di Tempatnya? 🚮♻️ | Edukasi Anak Bahasa Indonesia"
+     "title": "Kenapa Harus Membuang Sampah di Tempatnya? 🚮♻️ | Edukasi Anak Bahasa Indonesia",
+     "bad": false
     },
     {
      "id": "lyuio6HHZOQ",
-     "title": "Kok Bisa Banjir? 🚣‍♂️ Yuk Belajar Bareng Enzo! | Hi Enzo"
+     "title": "Kok Bisa Banjir? 🚣‍♂️ Yuk Belajar Bareng Enzo! | Hi Enzo",
+     "bad": false
     },
     {
      "id": "CErrCF0JAY4",
-     "title": "EDUKASI ANAK KENAPA KITA HARUS MAKAN SAYUR - children's education why we should eat vegetables"
+     "title": "EDUKASI ANAK KENAPA KITA HARUS MAKAN SAYUR - children's education why we should eat vegetables",
+     "bad": false
     },
     {
      "id": "TX88AT1ZRZI",
-     "title": "Kenapa Kita Harus Makan Setiap Hari? Yuk Cari Tahu!"
+     "title": "Kenapa Kita Harus Makan Setiap Hari? Yuk Cari Tahu!",
+     "bad": false
     },
     {
      "id": "AldzALsDQU4",
-     "title": "Tau, Nggak Sih? Kenapa Kita Harus Makan Sayur dan Buah? 🥦🍎 | Edukasi Anak | CaBoy Kids"
+     "title": "Tau, Nggak Sih? Kenapa Kita Harus Makan Sayur dan Buah? 🥦🍎 | Edukasi Anak | CaBoy Kids",
+     "bad": false
     },
     {
      "id": "VlXabYhFz90",
-     "title": "Apa Jadinya Jika Kita Berhenti Sikat Gigi?"
+     "title": "Apa Jadinya Jika Kita Berhenti Sikat Gigi?",
+     "bad": false
     },
     {
      "id": "lo6cXX-QPbY",
-     "title": "❤️ Jangan Bikin Ayah & Ibu Sedih! | Adab kepada Orang Tua dalam Islam | Belajar Bersama Izmi"
+     "title": "❤️ Jangan Bikin Ayah & Ibu Sedih! | Adab kepada Orang Tua dalam Islam | Belajar Bersama Izmi",
+     "bad": false
     },
     {
      "id": "rl4Qv5a7T7I",
-     "title": "MAKAN PAKAI TANGAN KANAN - Riko The Series Season 03 - Episode 5"
+     "title": "MAKAN PAKAI TANGAN KANAN - Riko The Series Season 03 - Episode 5",
+     "bad": false
     },
     {
      "id": "GKZ7DvVHGJQ",
-     "title": "Apa Ya ? Penyebab Angin Puting Beliung"
+     "title": "Apa Ya ? Penyebab Angin Puting Beliung",
+     "bad": false
     },
     {
      "id": "aPQQBBn7BrA",
-     "title": "Bagaimana Sains Menjelaskan Terjadinya Tornado Atau Puting Beliung ?"
+     "title": "Bagaimana Sains Menjelaskan Terjadinya Tornado Atau Puting Beliung ?",
+     "bad": false
     },
     {
      "id": "Ep4dLKz2oLY",
-     "title": "Bagaimana Sains Menjelaskan Terjadinya Banjir Akibat Deforestasi ?"
+     "title": "Bagaimana Sains Menjelaskan Terjadinya Banjir Akibat Deforestasi ?",
+     "bad": false
     },
     {
      "id": "yJmLyytvyR4",
-     "title": "Bagaimana Industri Tuna Modern Menghasilkan Tuna Dalam Jumlah Besar"
+     "title": "Bagaimana Industri Tuna Modern Menghasilkan Tuna Dalam Jumlah Besar",
+     "bad": false
     },
     {
      "id": "uPmHbdA3WOU",
-     "title": "Supervolcano Atau Gunung Berapi Super: Kekuatan Bumi yang Bisa Mengubah Iklim Dunia"
+     "title": "Supervolcano Atau Gunung Berapi Super: Kekuatan Bumi yang Bisa Mengubah Iklim Dunia",
+     "bad": false
     },
     {
      "id": "wz2LyGRTeCo",
-     "title": "Proses Budidaya Kepiting Bakau: Cara Cepat Bikin Gemuk"
+     "title": "Proses Budidaya Kepiting Bakau: Cara Cepat Bikin Gemuk",
+     "bad": false
     },
     {
      "id": "7e0I-UqTU-Q",
-     "title": "Bagaimana Gempa Bumi Terbentuk? Penjelasan Sains yang Jarang Dibahas"
+     "title": "Bagaimana Gempa Bumi Terbentuk? Penjelasan Sains yang Jarang Dibahas",
+     "bad": false
     },
     {
      "id": "EONwrMvIwQo",
-     "title": "Buah Tin: Komoditas Langka yang Masih Diproduksi dengan Cara Ribuan Tahun Lalu"
+     "title": "Buah Tin: Komoditas Langka yang Masih Diproduksi dengan Cara Ribuan Tahun Lalu",
+     "bad": false
     },
     {
      "id": "55h3zOi8f-A",
-     "title": "Hutan Hujan: Sistem Kehidupan Paling Kompleks di Bumi"
+     "title": "Hutan Hujan: Sistem Kehidupan Paling Kompleks di Bumi",
+     "bad": false
     },
     {
      "id": "Y8qEwxaNCEg",
-     "title": "Bagaimana Sains Menjelaskan Terjadinya Petir"
+     "title": "Bagaimana Sains Menjelaskan Terjadinya Petir",
+     "bad": false
     },
     {
      "id": "nODq4YA92yI",
-     "title": "Mengapa Indonesia Sering Dilanda Gempa Bumi ?"
+     "title": "Mengapa Indonesia Sering Dilanda Gempa Bumi ?",
+     "bad": false
     },
     {
      "id": "rdup7m63hjM",
-     "title": "Bagaimana Cokelat Dibuat: Perjalanan dari Buah Kakao ke Lelehan Cokelat Manis"
+     "title": "Bagaimana Cokelat Dibuat: Perjalanan dari Buah Kakao ke Lelehan Cokelat Manis",
+     "bad": false
     },
     {
      "id": "gEq6Hrb5Lns",
-     "title": "Mengapa Kebakaran Hutan Terus Terjadi? Sains di Balik Api Global"
+     "title": "Mengapa Kebakaran Hutan Terus Terjadi? Sains di Balik Api Global",
+     "bad": false
     },
     {
      "id": "d5YvJeaOFPw",
-     "title": "Bulan: Ternyata Tidak Sesederhana yang Kita Lihat"
+     "title": "Bulan: Ternyata Tidak Sesederhana yang Kita Lihat",
+     "bad": false
     },
     {
      "id": "sar8hfb7OVg",
-     "title": "Kenapa Musim Hujan Kita Makin Tidak Menentu? Rahasia Angin Monsun Terungkap"
+     "title": "Kenapa Musim Hujan Kita Makin Tidak Menentu? Rahasia Angin Monsun Terungkap",
+     "bad": false
     },
     {
      "id": "32wmc1hY8xo",
-     "title": "Bagaimana Sains Menjelaskan Gunung Berapi Erupsi"
+     "title": "Bagaimana Sains Menjelaskan Gunung Berapi Erupsi",
+     "bad": false
     },
     {
      "id": "jejv18CdvHM",
-     "title": "Bagaimana Sains Menjelaskan Terjadinya Gerhana Bulan dan Fase Fase Bulan"
+     "title": "Bagaimana Sains Menjelaskan Terjadinya Gerhana Bulan dan Fase Fase Bulan",
+     "bad": false
     },
     {
      "id": "gwVhN0cic7c",
-     "title": "Siklus Hidup Kupu-Kupu #AlamSemenit"
+     "title": "Siklus Hidup Kupu-Kupu #AlamSemenit",
+     "bad": false
     },
     {
      "id": "KTi36ZsK-tA",
-     "title": "Bunyian Malam yang Perlahan Menghilang #AlamSemenit"
+     "title": "Bunyian Malam yang Perlahan Menghilang #AlamSemenit",
+     "bad": false
     },
     {
      "id": "L-ZVqCMz9RQ",
-     "title": "Tanaman Karnivora #AlamSemenit"
+     "title": "Tanaman Karnivora #AlamSemenit",
+     "bad": false
     },
     {
      "id": "02joYvQUvso",
-     "title": "Putri, Kenapa Malu? #AlamSemenit"
+     "title": "Putri, Kenapa Malu? #AlamSemenit",
+     "bad": false
     },
     {
      "id": "9wO7Q93HObQ",
-     "title": "Kersen: Tumbuhan Nostalgia Dengan Manfaat Sejuta #AlamSemenit"
+     "title": "Kersen: Tumbuhan Nostalgia Dengan Manfaat Sejuta #AlamSemenit",
+     "bad": false
     },
     {
      "id": "MRMc0VjhIwk",
-     "title": "Video MRMc0VjhIwk"
+     "title": "Video MRMc0VjhIwk",
+     "bad": false
     },
     {
      "id": "LHEID3GCu7w",
-     "title": "Pisang yang Mungkin Menghilang #AlamSemenit"
+     "title": "Pisang yang Mungkin Menghilang #AlamSemenit",
+     "bad": false
     },
     {
      "id": "4GUUZDri4GY",
-     "title": "Bagaimana Cicak Muncul di Rumah Kamu | Highlights #AlamSemenit"
+     "title": "Bagaimana Cicak Muncul di Rumah Kamu | Highlights #AlamSemenit",
+     "bad": false
     },
     {
      "id": "KU5BdkuwPcI",
-     "title": "ZOOM 1000X KOTORAN KUKU - EKSPERIMEN"
+     "title": "ZOOM 1000X KOTORAN KUKU - EKSPERIMEN",
+     "bad": false
     },
     {
      "id": "Pjf8Iv1eFUI",
-     "title": "Kenapa Ciki Enak Tapi Berbahaya? Bahaya Makan Ciki Tiap Hari!"
+     "title": "Kenapa Ciki Enak Tapi Berbahaya? Bahaya Makan Ciki Tiap Hari!",
+     "bad": false
     },
     {
      "id": "6G7dlyBYPnY",
-     "title": "JANGAN JAJAN SEMBARANGAN! 12 Jajanan SD Paling Tidak Sehat & Menjijikan di Indonesia ⚠️"
+     "title": "JANGAN JAJAN SEMBARANGAN! 12 Jajanan SD Paling Tidak Sehat & Menjijikan di Indonesia ⚠️",
+     "bad": false
     },
     {
      "id": "OTVTi0ecWLg",
-     "title": "BAHAYA SERING MENGKONSUMSI MAKANAN RINGAN - DOKTER SADDAM ISMAIL"
+     "title": "BAHAYA SERING MENGKONSUMSI MAKANAN RINGAN - DOKTER SADDAM ISMAIL",
+     "bad": false
     },
     {
      "id": "Y3v91U8AY4I",
-     "title": "Bahaya Jajan Sembarangan"
+     "title": "Bahaya Jajan Sembarangan",
+     "bad": false
     },
     {
      "id": "vB2-1ai_9p4",
-     "title": "Apa yang Terjadi Pada Tubuh Jika Jarang Mandi? | Hidup Sehat tvOne"
+     "title": "Apa yang Terjadi Pada Tubuh Jika Jarang Mandi? | Hidup Sehat tvOne",
+     "bad": false
     },
     {
      "id": "4WdQMoefzro",
-     "title": "Tahu Manfaat Minum Air Putih | Arsa & Acha Jadi Rajin Minum Air 💧 | Cerita Anak Islami"
+     "title": "Tahu Manfaat Minum Air Putih | Arsa & Acha Jadi Rajin Minum Air 💧 | Cerita Anak Islami",
+     "bad": false
     },
     {
      "id": "Ldziq516v6k",
-     "title": "Bahaya Minum Teh Bagi Anak? Parents Perlu Waspada!"
+     "title": "Bahaya Minum Teh Bagi Anak? Parents Perlu Waspada!",
+     "bad": false
     },
     {
      "id": "wFL6b0QWwuc",
-     "title": "Jangan Biarkan Rumah Kotor | Kisah Teladan Nabi | Cerita Islami | Cerita Anak Muslim"
+     "title": "Jangan Biarkan Rumah Kotor | Kisah Teladan Nabi | Cerita Islami | Cerita Anak Muslim",
+     "bad": false
     },
     {
      "id": "eE0oLYpJrLA",
-     "title": "KEBANYAKAN MAKAN PERMEN - Riko The Series Season 02 - Episode 14"
+     "title": "KEBANYAKAN MAKAN PERMEN - Riko The Series Season 02 - Episode 14",
+     "bad": false
     },
     {
      "id": "IQXHSBrMMN8",
-     "title": "Belajar Menjaga Kebersihan Diri Bersama Carlo | Dunia ABC | Video Edukasi"
+     "title": "Belajar Menjaga Kebersihan Diri Bersama Carlo | Dunia ABC | Video Edukasi",
+     "bad": false
     },
     {
      "id": "ihHkudstAOQ",
-     "title": "😱 Kuman Pesta di Rambut Pipo! Gara-Gara Malas Keramas! 🐼🦠 #ceritaanak"
+     "title": "😱 Kuman Pesta di Rambut Pipo! Gara-Gara Malas Keramas! 🐼🦠 #ceritaanak",
+     "bad": false
     },
     {
      "id": "D6NNFbI8O2w",
-     "title": "Jangan Marah! Jalan Rahasia Menuju Surga - Keutamaan Meredam Amarah | Kisah Teladan Nabi"
+     "title": "Jangan Marah! Jalan Rahasia Menuju Surga - Keutamaan Meredam Amarah | Kisah Teladan Nabi",
+     "bad": false
     },
     {
      "id": "741rkbxl0dU",
-     "title": "Kebersihan Rumah, Kunci Kesehatan - VIDEO ANIMASI"
+     "title": "Kebersihan Rumah, Kunci Kesehatan - VIDEO ANIMASI",
+     "bad": false
     }
    ]
   },
@@ -460,111 +546,138 @@
    "videos": [
     {
      "id": "6nuKeRjIC00",
-     "title": "Belajar huruf A untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf A untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "VVZqgTWGthk",
-     "title": "Belajar huruf B untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf B untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "iD9AZMd0-t4",
-     "title": "Belajar huruf C untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf C untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "u3b_zEurqkw",
-     "title": "Belajar huruf D untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf D untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "d25i1Rb6TLc",
-     "title": "Belajar huruf E untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf E untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "Nd1aKcM7wrM",
-     "title": "Belajar huruf F untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf F untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "bQCkxomADeQ",
-     "title": "Belajar huruf G untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf G untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "J-IKPdtdi_8",
-     "title": "Belajar huruf H untuk anak PAUD / TK dan SD"
+     "title": "Belajar huruf H untuk anak PAUD / TK dan SD",
+     "bad": false
     },
     {
      "id": "F2Sftdw8Z-A",
-     "title": "Belajar huruf i untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf i untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "NdVl-_9_PwY",
-     "title": "Belajar huruf J untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf J untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "tHWm7XknNxY",
-     "title": "Belajar huruf K untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf K untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "dzNnA7IVq7w",
-     "title": "Belajar huruf L untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf L untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "IJPDWvyrT0E",
-     "title": "Belajar huruf M untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf M untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "sG4qwOm_lKk",
-     "title": "Belajar huruf N untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf N untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "GzTHursHok0",
-     "title": "Belajar huruf O untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf O untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "HCxV0-cT0uE",
-     "title": "Belajar huruf P untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf P untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "PL77ARQ56yA",
-     "title": "Belajar huruf Q untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf Q untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "Le5n8rouBjE",
-     "title": "Belajar huruf R untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf R untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "jOlkcuaPFiI",
-     "title": "Belajar huruf S untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf S untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "xC1_LrKd9NM",
-     "title": "Belajar huruf T untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf T untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "QRKdGp6mxIQ",
-     "title": "Belajar huruf U untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf U untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "yHfCy_BdxiI",
-     "title": "Belajar huruf V untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf V untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "HTv1H9qTams",
-     "title": "Belajar huruf W untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf W untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "Qp4OLORPEKc",
-     "title": "Belajar huruf X untuk anak SD"
+     "title": "Belajar huruf X untuk anak SD",
+     "bad": false
     },
     {
      "id": "QXd2U0HkHWQ",
-     "title": "Belajar huruf Y untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf Y untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "XuSJ2AwVDQs",
-     "title": "Belajar huruf Z untuk anak PAUD/TK dan SD"
+     "title": "Belajar huruf Z untuk anak PAUD/TK dan SD",
+     "bad": false
     },
     {
      "id": "uDgg27gh3Co",
-     "title": "belajar Alfabet A sampai Z untuk Paud TK dan SD, membaca nama-nama benda"
+     "title": "belajar Alfabet A sampai Z untuk Paud TK dan SD, membaca nama-nama benda",
+     "bad": false
     }
    ]
   },
@@ -575,7 +688,8 @@
    "videos": [
     {
      "id": "5mgN7pRvkyw",
-     "title": "Belajar Berhitung dan mengenal angka untuk anak"
+     "title": "Belajar Berhitung dan mengenal angka untuk anak",
+     "bad": false
     }
    ]
   },
@@ -586,11 +700,13 @@
    "videos": [
     {
      "id": "bh_IPyfx7us",
-     "title": "Alif ba ta - belajar hijaiyah (no music)"
+     "title": "Alif ba ta - belajar hijaiyah (no music)",
+     "bad": false
     },
     {
      "id": "n4qrLug7Pc8",
-     "title": "belajar huruf hijahiyah - Arabic Alphabet"
+     "title": "belajar huruf hijahiyah - Arabic Alphabet",
+     "bad": false
     }
    ]
   },
@@ -601,39 +717,48 @@
    "videos": [
     {
      "id": "EGZBCR8WFvA",
-     "title": "dzikir pagi petang untuk perlidungan dari wabah penyakit dan musibah"
+     "title": "dzikir pagi petang untuk perlidungan dari wabah penyakit dan musibah",
+     "bad": false
     },
     {
      "id": "bs94bGHH-00",
-     "title": "Doa berlindung dari wabah penyakit"
+     "title": "Doa berlindung dari wabah penyakit",
+     "bad": false
     },
     {
      "id": "Pqe-kJ8W8OY",
-     "title": "Doa masuk kamar mandi (WC) dan doa keluar kamar mandi (WC)"
+     "title": "Doa masuk kamar mandi (WC) dan doa keluar kamar mandi (WC)",
+     "bad": false
     },
     {
      "id": "xFZMOXNDbe0",
-     "title": "Do'a ketika bersin"
+     "title": "Do'a ketika bersin",
+     "bad": false
     },
     {
      "id": "pmVWLg2Fk-I",
-     "title": "DOA BERBUKA PUASA"
+     "title": "DOA BERBUKA PUASA",
+     "bad": false
     },
     {
      "id": "jJyDNB-6wMU",
-     "title": "Doa keluar rumah dan masuk Rumah"
+     "title": "Doa keluar rumah dan masuk Rumah",
+     "bad": false
     },
     {
      "id": "mwPVPpTwu04",
-     "title": "Doa mendengar halilintar dan doa disaat hujan turun"
+     "title": "Doa mendengar halilintar dan doa disaat hujan turun",
+     "bad": false
     },
     {
      "id": "VN7lrj32CMY",
-     "title": "doa kebaikan dunia dan akhirat"
+     "title": "doa kebaikan dunia dan akhirat",
+     "bad": false
     },
     {
      "id": "sfpdTMIDG_k",
-     "title": "Doa Permohonan Ampun Untuk Orang Tua serta orang mukmin"
+     "title": "Doa Permohonan Ampun Untuk Orang Tua serta orang mukmin",
+     "bad": false
     }
    ]
   },
@@ -644,11 +769,13 @@
    "videos": [
     {
      "id": "wto17Tw0w-w",
-     "title": "Rukun Islam"
+     "title": "Rukun Islam",
+     "bad": false
     },
     {
      "id": "vOIbblb6MkE",
-     "title": "Rukun Iman"
+     "title": "Rukun Iman",
+     "bad": false
     }
    ]
   },
@@ -659,43 +786,53 @@
    "videos": [
     {
      "id": "eTFC4WbRgvA",
-     "title": "Kisah Masa Kecil Nabi Muhammad ﷺ yang Penuh Kehilangan"
+     "title": "Kisah Masa Kecil Nabi Muhammad ﷺ yang Penuh Kehilangan",
+     "bad": false
     },
     {
      "id": "iId7C-SDaq4",
-     "title": "Mengapa Sang Rahib Tiba-Tiba Keluar dari Tempat Pertapaannya?"
+     "title": "Mengapa Sang Rahib Tiba-Tiba Keluar dari Tempat Pertapaannya?",
+     "bad": false
     },
     {
      "id": "UqQTktop284",
-     "title": "Al-Amin Kehidupan Muhammad ﷺ Sebelum Wahyu Turun"
+     "title": "Al-Amin Kehidupan Muhammad ﷺ Sebelum Wahyu Turun",
+     "bad": false
     },
     {
      "id": "_TbrsXoUXgc",
-     "title": "Kisah Pernikahan Nabi Muhammad SAW dan Khadijah"
+     "title": "Kisah Pernikahan Nabi Muhammad SAW dan Khadijah",
+     "bad": false
     },
     {
      "id": "v9TSI86f2q4",
-     "title": "Banjir Besar Makkah dan Perebutan Hajar Aswad  Kisah sebelum wahyu  Rasulullah ﷺ Turun"
+     "title": "Banjir Besar Makkah dan Perebutan Hajar Aswad  Kisah sebelum wahyu  Rasulullah ﷺ Turun",
+     "bad": false
     },
     {
      "id": "l9lfNdfWSZU",
-     "title": "Al-Qasim Putra Nabi yang Tak Terlupakan  Kisah di Balik Nama Abul Qasim"
+     "title": "Al-Qasim Putra Nabi yang Tak Terlupakan  Kisah di Balik Nama Abul Qasim",
+     "bad": false
     },
     {
      "id": "FO5aeF0l9YI",
-     "title": "Kalung Khadijah di Medan badar Kisah Zainab, Putri Sulung Rasulullah ﷺ"
+     "title": "Kalung Khadijah di Medan badar Kisah Zainab, Putri Sulung Rasulullah ﷺ",
+     "bad": false
     },
     {
      "id": "8FxGGMkHWL0",
-     "title": "Ruqayyah dan Ummu Kultsum Kisah Dua Putri Rasulullah ﷺ yang Penuh Pengorbanan dan Ujian Hidup"
+     "title": "Ruqayyah dan Ummu Kultsum Kisah Dua Putri Rasulullah ﷺ yang Penuh Pengorbanan dan Ujian Hidup",
+     "bad": false
     },
     {
      "id": "S8hoQZOHK3Q",
-     "title": "Masa Kecil Fatimah Az-Zahra, Putri Rasulullah ﷺ Kisah Keluarga Nabi yang Penuh Makna"
+     "title": "Masa Kecil Fatimah Az-Zahra, Putri Rasulullah ﷺ Kisah Keluarga Nabi yang Penuh Makna",
+     "bad": false
     },
     {
      "id": "VkQ9n2I-MIk",
-     "title": "Masa Kecil Zaid dan Ali Dua Anak yang Tumbuh Dekat dengan Rasulullah ﷺ"
+     "title": "Masa Kecil Zaid dan Ali Dua Anak yang Tumbuh Dekat dengan Rasulullah ﷺ",
+     "bad": false
     }
    ]
   }
