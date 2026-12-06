@@ -835,6 +835,17 @@
      "bad": false
     }
    ]
+  },
+  {
+   "name": "Belajar Membaca",
+   "icon": "📚",
+   "color": "#2a2466",
+   "videos": [
+    {
+     "id": "gUISAoJO5gg",
+     "title": "bacalah 1 // bacalah 1 full version/ belajar membaca untuk anak TK"
+    }
+   ]
   }
  ],
  "child": {
