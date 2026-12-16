@@ -3,8 +3,8 @@
  "settings": {
   "mode": "off",
   "start": "06:00",
-  "minutes": 100,
-  "reset": 35
+  "minutes": 90,
+  "reset": 36
  },
  "folders": [
   {
